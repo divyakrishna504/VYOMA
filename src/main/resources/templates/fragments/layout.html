@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<body>
+<th:block th:fragment="favicon">
+    <link rel="icon" type="image/png" th:href="@{/images/vyoma-logo.png}">
+</th:block>
+<header th:fragment="header" class="site-header">
+    <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+        <a class="navbar-brand brand-lockup" th:href="@{/}">
+            <img class="brand-logo" th:src="@{/images/vyoma-logo.png}" alt="VYOMA — A Universe of Everything">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <li class="nav-item"><a class="nav-link" th:href="@{/}">Home</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/products}">Products</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/#categories}">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/login}">Login</a></li>
+                <li class="nav-item">
+                    <a class="nav-link cart-link" th:href="@{/cart}">Cart <span aria-hidden="true">↗</span></a>
+                </li>
+            </ul>
+            <form class="header-search ms-lg-4 mt-3 mt-lg-0" th:action="@{/products}" method="get" role="search">
+                <label class="visually-hidden" for="header-query">Search products</label>
+                <input id="header-query" name="query" type="search" placeholder="Search the collection"
+                       th:value="${query}">
+                <button type="submit" aria-label="Search">⌕</button>
+            </form>
+        </div>
+    </nav>
+</header>
+
+<footer th:fragment="footer" class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <a class="footer-brand" th:href="@{/}">
+                <img class="footer-logo" th:src="@{/images/vyoma-logo.png}" alt="VYOMA — A Universe of Everything">
+            </a>
+        </div>
+        <div class="footer-note">
+            <span>Thoughtfully gathered. Made to be yours.</span>
+            <a class="footer-admin-link" th:href="@{/login}">Admin Login</a>
+            <span>© 2026 VYOMA</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

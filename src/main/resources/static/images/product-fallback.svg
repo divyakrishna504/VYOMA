@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title description">
+    <title id="title">Product image unavailable</title>
+    <desc id="description">A simple product box illustration on a cream background.</desc>
+    <rect width="800" height="1000" fill="#fff9ef"/>
+    <circle cx="400" cy="430" r="205" fill="#f3eafb"/>
+    <path d="M288 367 400 305l112 62v133l-112 63-112-63z" fill="#fff" stroke="#673ab7" stroke-width="12" stroke-linejoin="round"/>
+    <path d="m288 367 112 63 112-63M400 430v133" fill="none" stroke="#673ab7" stroke-width="12" stroke-linejoin="round"/>
+    <path d="m364 325 112 63" fill="none" stroke="#d4af37" stroke-width="12" stroke-linecap="round"/>
+    <text x="400" y="695" fill="#40206d" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">Image unavailable</text>
+</svg>

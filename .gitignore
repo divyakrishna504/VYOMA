@@ -1,0 +1,21 @@
+# Java and Maven
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Local database files
+data/
+*.mv.db
+*.trace.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
